@@ -4,6 +4,14 @@ Plugin BetterDiscord qui synchronise automatiquement ton CSS personnalisé et le
 
 **Auteur :** Raggap14  
 **Version :** 1.3.0
+![Tuto AutoSyncCompte en 8 étapes](tuto.png)
+
+LIEN --- 
+Créer le Gist secret --- https://www.google.com/url?sa=i&source=web&rct=j&url=https://gist.github.com/&ved=2ahUKEwjSxqbnqeSYAxWnU6QEHSjLOlMQy_kOegYIAggUEAA&opi=89978449&cd&psig=AOvVaw3TtJYktRWMi22CmcTzDQp8&ust=1797936572948000
+
+Créer le token --- https://www.google.com/url?sa=i&source=web&rct=j&url=https://github.com/settings/tokens&ved=2ahUKEwjSxqbnqeSYAxWnU6QEHSjLOlMQy_kOegYIAggVEAA&opi=89978449&cd&psig=AOvVaw3TtJYktRWMi22CmcTzDQp8&ust=1797936572948000
+
+Mets la même chose pour l’image 2. 
 
 `AutoSyncCompte` sauvegarde et restaure automatiquement ton **CSS personnalisé** (`custom.css`) ainsi que les configurations de tes plugins BetterDiscord (`*.config.json`) dès que tu utilises le **même compte Discord** sur plusieurs PC.
 
