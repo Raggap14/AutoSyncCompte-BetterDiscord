@@ -9,7 +9,7 @@ Plugin BetterDiscord qui synchronise automatiquement ton CSS personnalisé et le
 LIEN --- 
 Créer le Gist secret --- https://www.google.com/url?sa=i&source=web&rct=j&url=https://gist.github.com/&ved=2ahUKEwjSxqbnqeSYAxWnU6QEHSjLOlMQy_kOegYIAggUEAA&opi=89978449&cd&psig=AOvVaw3TtJYktRWMi22CmcTzDQp8&ust=1797936572948000
 
-Créer le token --- https://www.google.com/url?sa=i&source=web&rct=j&url=https://github.com/settings/tokens&ved=2ahUKEwjSxqbnqeSYAxWnU6QEHSjLOlMQy_kOegYIAggVEAA&opi=89978449&cd&psig=AOvVaw3TtJYktRWMi22CmcTzDQp8&ust=1797936572948000
+Créer le token --- https://www.google.com/goto?url=CAESXQHEIkXX4O2-O9mycFxH6bLnYMb5CFZwrhqAu11ssXw6wi7-bWP4lIu1uNc6LsTXsrnJ3Lko90wZlHj39PgNzTQiPmKc_v1g83T6rLa_ASpZCkSaPgJxrOhNIAukmw&gsessionid=A8SRBw0edmJ3btSX02wku3GY2aUEWOomGtIqb4EGSa-PUmWF5OByZA
 
 Mets la même chose pour l’image 2. 
 
